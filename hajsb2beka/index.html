@@ -4,6 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HajsB2Beka – danmar.app</title>
+  <meta name="description" content="HajsB2Beka – projekty, klienci i finanse w jednym miejscu. Przychody, koszty i zysk Twoich projektów, offline, w każdej walucie.">
+  <link rel="icon" type="image/png" href="/hajsb2beka/assets/icon-192.png">
+  <link rel="apple-touch-icon" href="/hajsb2beka/assets/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HajsB2Beka">
+  <meta property="og:description" content="Projekty, klienci i finanse w jednym miejscu. Aplikacja na Androida.">
+  <meta property="og:image" content="https://danmar.app/hajsb2beka/assets/feature-graphic.png">
+  <meta property="og:url" content="https://danmar.app/hajsb2beka/">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -13,18 +21,148 @@
   </header>
   <main>
     <section id="pl">
-      <h1>HajsB2Beka</h1>
-      <!-- UZUPEŁNIJ: krótki opis aplikacji -->
-      <p class="lead">Aplikacja na Androida.</p>
-      <!-- UZUPEŁNIJ: link do Google Play po publikacji, np. https://play.google.com/store/apps/details?id=TWOJ.PAKIET -->
-      <p><a class="button" href="#">Pobierz z Google Play</a></p>
-      <p><a href="/hajsb2beka/privacy/">Polityka prywatności</a></p>
+      <div class="app-hero">
+        <img class="app-icon" src="/hajsb2beka/assets/icon-192.png" width="96" height="96" alt="Ikona aplikacji HajsB2Beka">
+        <div>
+          <h1>HajsB2Beka</h1>
+          <p class="lead">Projekty, klienci i finanse w jednym miejscu.</p>
+        </div>
+      </div>
+      <p>HajsB2Beka to osobiste centrum zarządzania portfolio projektów — klienckich i prywatnych. Zapisujesz przychody i koszty, a aplikacja pokazuje, ile naprawdę zarabia każdy projekt, każdy klient i każdy miesiąc. Działa w pełni offline, a Twoje dane zostają na Twoim telefonie.</p>
+      <p><a class="button" href="https://play.google.com/store/apps/details?id=app.danmar.hajsb2beka">Pobierz z Google Play</a></p>
+
+      <ul class="shots" aria-label="Zrzuty ekranu">
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/01-pulpit.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/01-pulpit.webp" width="540" height="1200" loading="lazy" alt="Pulpit">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/02-projekty.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/02-projekty.webp" width="540" height="1200" loading="lazy" alt="Lista projektów">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/03-projekt-finanse.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/03-projekt-finanse.webp" width="540" height="1200" loading="lazy" alt="Finanse projektu">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/04-klienci.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/04-klienci.webp" width="540" height="1200" loading="lazy" alt="Klienci">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/06-nowy-wpis.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/06-nowy-wpis.webp" width="540" height="1200" loading="lazy" alt="Nowy wpis">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/07-raporty-miesiac.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/07-raporty-miesiac.webp" width="540" height="1200" loading="lazy" alt="Raport miesięczny">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/08-raporty-rok.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/08-raporty-rok.webp" width="540" height="1200" loading="lazy" alt="Raport roczny">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/09-ustawienia.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/09-ustawienia.webp" width="540" height="1200" loading="lazy" alt="Ustawienia">
+        </picture></li>
+      </ul>
+
+      <h2>Dla kogo?</h2>
+      <p>Dla freelancerów, programistów, twórców i małych firm, które prowadzą kilka projektów naraz i chcą wiedzieć, które z nich się opłacają — bez arkuszy kalkulacyjnych i bez wysyłania danych do chmury.</p>
+
+      <h2>Funkcje</h2>
+      <ul class="features">
+        <li><strong>Pulpit</strong> — przychody, koszty, zysk i marża bieżącego miesiąca z porównaniem do poprzedniego, wykres z ostatnich 6 miesięcy, aktywne projekty i nadchodzące płatności.</li>
+        <li><strong>Projekty</strong> — klienckie i prywatne, ze statusem (Pomysł → W realizacji → Wdrożony → Utrzymanie → Archiwum), opisem, notatkami, terminem, wyceną, linkami i własną ikoną.</li>
+        <li><strong>Klienci</strong> — dane kontaktowe, NIP, notatki i logo, lista projektów i suma przychodów od klienta.</li>
+        <li><strong>Przychody i koszty w dowolnej walucie</strong> — kurs pobierany automatycznie z API NBP na dzień transakcji lub wpisany ręcznie i zapamiętywany przy zapisie. Statusy „zafakturowane” i „opłacone”.</li>
+        <li><strong>Płatności cykliczne</strong> — hosting, domeny, subskrypcje, umowy serwisowe: ustaw raz (co miesiąc, co kwartał lub co rok), a kolejne wpisy dodadzą się same.</li>
+        <li><strong>Raporty</strong> — widok miesięczny i roczny, filtry, wykres przychodów i kosztów z linią zysku, struktura kosztów, zysk i marża każdego projektu.</li>
+        <li><strong>Eksport do PDF i CSV</strong> — raport A4 do wysłania lub wydruku i CSV, który poprawnie otwiera się w Excelu z polskimi znakami.</li>
+        <li><strong>Ustawienia</strong> — waluta bazowa, motyw jasny, ciemny lub systemowy, kolory dopasowane do tapety (Android 12+), własne kategorie i kopia zapasowa danych razem z obrazami.</li>
+      </ul>
+
+      <h2>Twoje dane zostają u Ciebie</h2>
+      <ul>
+        <li>Brak konta i logowania.</li>
+        <li>Wszystkie dane są zapisane tylko na Twoim urządzeniu.</li>
+        <li>Internet jest potrzebny wyłącznie do pobrania kursów walut z publicznego API Narodowego Banku Polskiego.</li>
+        <li>Kopię zapasową tworzysz sam i sam decydujesz, gdzie ją przechowujesz.</li>
+      </ul>
+
+      <h2>Najczęstsze pytania</h2>
+      <h3>Ile kosztuje aplikacja?</h3>
+      <p>Płacisz raz, przy zakupie w Google Play. Bez subskrypcji i bez reklam.</p>
+      <h3>Czy potrzebuję internetu?</h3>
+      <p>Nie. Internet jest potrzebny tylko do automatycznego pobrania kursu waluty. Bez niego możesz wpisać kurs ręcznie.</p>
+      <h3>Jakie waluty są obsługiwane?</h3>
+      <p>Wszystkie z tabeli A NBP są przeliczane automatycznie. Dla innych walut wystarczy podać kurs ręcznie.</p>
+      <h3>Jak przenieść dane na nowy telefon?</h3>
+      <p>W Ustawieniach utwórz kopię zapasową, przenieś plik na nowe urządzenie i przywróć go w aplikacji.</p>
+      <h3>Czy aplikacja wystawia faktury?</h3>
+      <p>Nie. HajsB2Beka służy do śledzenia przychodów i kosztów oraz oceny rentowności projektów. Status „zafakturowane” pozwala oznaczyć wpisy, dla których faktura została już wystawiona.</p>
+
+      <h2>Wymagania</h2>
+      <p>Android 8.0 lub nowszy. Aplikacja jest dostępna w języku polskim.</p>
+      <p><a class="button" href="https://play.google.com/store/apps/details?id=app.danmar.hajsb2beka">Pobierz z Google Play</a></p>
+      <p><a href="/hajsb2beka/privacy/">Polityka prywatności</a> · <a href="/hajsb2beka/regulamin/">Regulamin</a></p>
     </section>
+
     <section id="en" class="lang-block">
-      <h2>HajsB2Beka</h2>
-      <p class="lead">An Android app.</p>
-      <p><a class="button" href="#">Get it on Google Play</a></p>
-      <p><a href="/hajsb2beka/privacy/#en">Privacy policy</a></p>
+      <div class="app-hero">
+        <img class="app-icon" src="/hajsb2beka/assets/icon-192.png" width="96" height="96" alt="HajsB2Beka app icon">
+        <div>
+          <h2>HajsB2Beka</h2>
+          <p class="lead">Projects, clients and finances in one place.</p>
+        </div>
+      </div>
+      <p>HajsB2Beka is a personal hub for your portfolio of client and private projects. Record income and expenses, and the app shows how much each project, each client and each month really earns. It works fully offline and your data stays on your phone.</p>
+      <p><a class="button" href="https://play.google.com/store/apps/details?id=app.danmar.hajsb2beka">Get it on Google Play</a></p>
+
+      <ul class="shots" aria-label="Screenshots">
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/01-pulpit.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/01-pulpit.webp" width="540" height="1200" loading="lazy" alt="Dashboard">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/02-projekty.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/02-projekty.webp" width="540" height="1200" loading="lazy" alt="Project list">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/03-projekt-finanse.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/03-projekt-finanse.webp" width="540" height="1200" loading="lazy" alt="Project finances">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/04-klienci.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/04-klienci.webp" width="540" height="1200" loading="lazy" alt="Clients">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/06-nowy-wpis.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/06-nowy-wpis.webp" width="540" height="1200" loading="lazy" alt="New entry">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/07-raporty-miesiac.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/07-raporty-miesiac.webp" width="540" height="1200" loading="lazy" alt="Monthly report">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/08-raporty-rok.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/08-raporty-rok.webp" width="540" height="1200" loading="lazy" alt="Yearly report">
+        </picture></li>
+        <li><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/hajsb2beka/assets/screenshots/dark/09-ustawienia.webp">
+          <img src="/hajsb2beka/assets/screenshots/light/09-ustawienia.webp" width="540" height="1200" loading="lazy" alt="Settings">
+        </picture></li>
+      </ul>
+
+      <ul class="features">
+        <li><strong>Dashboard</strong> — this month's income, expenses, profit and margin, compared with the previous month.</li>
+        <li><strong>Projects and clients</strong> — statuses, notes, deadlines, quotes, links, project icons and client logos.</li>
+        <li><strong>Any currency</strong> — exchange rates fetched automatically from the National Bank of Poland (NBP) API or entered manually.</li>
+        <li><strong>Recurring payments</strong> — set them up once and new entries are added automatically.</li>
+        <li><strong>Reports and export</strong> — monthly and yearly reports, profit per project, PDF and CSV export.</li>
+        <li><strong>Privacy</strong> — no account, all data stored only on your device, internet used only for exchange rates.</li>
+      </ul>
+      <p>Requires Android 8.0 or newer. The app is available in Polish.</p>
+      <p><a href="/hajsb2beka/privacy/#en">Privacy policy</a> · <a href="/hajsb2beka/regulamin/#en">Terms of Service</a></p>
     </section>
   </main>
   <footer class="site">
