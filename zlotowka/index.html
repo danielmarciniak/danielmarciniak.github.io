@@ -3,7 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zlotowka – danmar.app</title>
+  <title>Złotówka – budżet zajęć dla dzieci – danmar.app</title>
+  <meta name="description" content="Złotówka – koszty, przychody i wynik zajęć dla maluchów. Bez konta, dane tylko w telefonie.">
+  <link rel="icon" type="image/png" href="/zlotowka/assets/icon-192.png">
+  <link rel="apple-touch-icon" href="/zlotowka/assets/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Złotówka – budżet zajęć dla dzieci">
+  <meta property="og:description" content="Koszty, przychody i wynik zajęć dla maluchów. Bez konta, dane tylko w telefonie.">
+  <meta property="og:image" content="https://danmar.app/zlotowka/assets/feature-graphic.png">
+  <meta property="og:url" content="https://danmar.app/zlotowka/">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -13,18 +21,113 @@
   </header>
   <main>
     <section id="pl">
-      <h1>Zlotowka</h1>
-      <!-- UZUPEŁNIJ: krótki opis aplikacji -->
-      <p class="lead">Aplikacja na Androida.</p>
-      <!-- UZUPEŁNIJ: link do Google Play po publikacji, np. https://play.google.com/store/apps/details?id=TWOJ.PAKIET -->
-      <p><a class="button" href="#">Pobierz z Google Play</a></p>
-      <p><a href="/zlotowka/privacy/">Polityka prywatności</a></p>
+      <div class="app-hero">
+        <img class="app-icon" src="/zlotowka/assets/icon-192.png" width="96" height="96" alt="Ikona aplikacji Złotówka">
+        <div>
+          <h1>Złotówka</h1>
+          <p class="lead">Koszty, przychody i wynik zajęć dla maluchów. Bez konta, dane tylko w telefonie.</p>
+        </div>
+      </div>
+      <p>Prowadzisz zajęcia sensoryczne, plastyczne albo animacje dla dzieci w wieku 1–3 lat? Złotówka pokazuje, ile naprawdę zarabiasz. Wpisujesz koszty i przychody w kilka sekund, a aplikacja liczy wynik miesiąca i pokazuje, na co idzie najwięcej pieniędzy.</p>
+      <p>Aplikacja powstała z myślą o osobach prowadzących działalność nierejestrowaną i małe, jednoosobowe działalności. Nie wymaga konta, internetu ani znajomości księgowości.</p>
+      <p><a class="button" href="https://play.google.com/store/apps/details?id=app.danmar.zlotowka">Pobierz z Google Play</a></p>
+
+      <ul class="shots" aria-label="Zrzuty ekranu">
+        <li><img src="/zlotowka/assets/screenshots/01-wynik-kolo.webp" width="540" height="1170" loading="lazy" alt="Wynik miesiąca z wykresem kołowym kosztów"></li>
+        <li><img src="/zlotowka/assets/screenshots/02-wynik-slupki.webp" width="540" height="1170" loading="lazy" alt="Przychody według źródeł na wykresie słupkowym"></li>
+        <li><img src="/zlotowka/assets/screenshots/03-transakcje.webp" width="540" height="1170" loading="lazy" alt="Lista transakcji z filtrami"></li>
+        <li><img src="/zlotowka/assets/screenshots/04-przychod.webp" width="540" height="1170" loading="lazy" alt="Dodawanie przychodu z placówki"></li>
+        <li><img src="/zlotowka/assets/screenshots/05-klienci.webp" width="540" height="1170" loading="lazy" alt="Klienci indywidualni"></li>
+        <li><img src="/zlotowka/assets/screenshots/06-kopia.webp" width="540" height="1170" loading="lazy" alt="Kopia danych: eksport i import CSV"></li>
+        <li><img src="/zlotowka/assets/screenshots/07-wynik-ciemny.webp" width="540" height="1170" loading="lazy" alt="Wynik miesiąca w ciemnym motywie"></li>
+      </ul>
+
+      <h2>Dla kogo</h2>
+      <ul>
+        <li>Prowadzący zajęcia sensoryczne i plastyczne dla maluchów</li>
+        <li>Animatorzy i animatorki zabaw dla dzieci</li>
+        <li>Osoby prowadzące zajęcia w żłobkach, klubach malucha i u klientów indywidualnych</li>
+      </ul>
+
+      <h2>Koszty</h2>
+      <ul>
+        <li>Gotowe kategorie dopasowane do zajęć z maluchami: materiały sensoryczne, plastyczne, zabawki i pomoce, wynajem sali, dojazd i inne</li>
+        <li>Kategorie możesz zmieniać, dodawać i usuwać</li>
+        <li>Kwota, kategoria, data i opis, bez zbędnych pól</li>
+      </ul>
+
+      <h2>Przychody</h2>
+      <ul>
+        <li>Placówki (np. żłobek, klub malucha) z adresem i domyślną stawką</li>
+        <li>Klienci indywidualni: zapisani na liście albo wpisani jednorazowo</li>
+        <li>Opcjonalna liczba dzieci na zajęciach</li>
+        <li>Możesz dopisywać dane wstecz</li>
+      </ul>
+
+      <h2>Wynik okresu</h2>
+      <ul>
+        <li>Przychody, koszty i wynik (zysk lub strata) dla miesiąca lub dowolnego zakresu dat</li>
+        <li>Wykres kołowy lub słupkowy kosztów według kategorii i przychodów według placówek</li>
+        <li>Od razu widać, z którego miejsca zarabiasz najwięcej i na co wydajesz najwięcej</li>
+        <li>Dotknięcie pozycji na wykresie otwiera listę jej transakcji</li>
+      </ul>
+
+      <h2>Twoje dane zostają u Ciebie</h2>
+      <ul>
+        <li>Wszystko jest zapisane tylko w telefonie</li>
+        <li>Bez konta, bez reklam, bez śledzenia, bez połączenia z internetem</li>
+        <li>Kopia danych do pliku CSV, który otworzysz w Excelu</li>
+        <li>Import z tej kopii po zmianie telefonu lub ponownej instalacji, bez duplikatów</li>
+      </ul>
+
+      <h2>Wygoda</h2>
+      <ul>
+        <li>Interfejs po polsku, kwoty w złotych</li>
+        <li>Jasny motyw i ciemny motyw do wyboru</li>
+        <li>Lista transakcji z filtrami i cofaniem usunięcia</li>
+        <li>Obsługa czytnika ekranu i dużej czcionki</li>
+      </ul>
+
+      <h2>Ważne</h2>
+      <p>Złotówka to prosty, pomocniczy zeszyt budżetu. Nie jest programem księgowym ani ewidencją podatkową i nie zastępuje porady księgowej. Kwoty zapisujesz brutto, w złotych. Dane nie są nigdzie wysyłane, więc pamiętaj o regularnym eksporcie kopii.</p>
+
+      <h2>Wymagania</h2>
+      <p>Android 8.0 lub nowszy. Aplikacja jest płatna (jednorazowo, w Google Play), bez reklam i subskrypcji.</p>
+      <p><a class="button" href="https://play.google.com/store/apps/details?id=app.danmar.zlotowka">Pobierz z Google Play</a></p>
+      <p><a href="/zlotowka/privacy/">Polityka prywatności</a> · <a href="/zlotowka/regulamin/">Regulamin</a></p>
     </section>
+
     <section id="en" class="lang-block">
-      <h2>Zlotowka</h2>
-      <p class="lead">An Android app.</p>
-      <p><a class="button" href="#">Get it on Google Play</a></p>
-      <p><a href="/zlotowka/privacy/#en">Privacy policy</a></p>
+      <div class="app-hero">
+        <img class="app-icon" src="/zlotowka/assets/icon-192.png" width="96" height="96" alt="Złotówka app icon">
+        <div>
+          <h2>Złotówka</h2>
+          <p class="lead">Costs, income and results for toddler classes. No account, data stays on your phone.</p>
+        </div>
+      </div>
+      <p>Złotówka is a simple budget app for people who run sensory and art classes or entertainment for children aged 1–3. Enter costs and income in seconds and the app calculates the monthly result and shows where most of your money goes.</p>
+      <p class="meta">The app is available in Polish only and is sold on Google Play in Poland.</p>
+      <p><a class="button" href="https://play.google.com/store/apps/details?id=app.danmar.zlotowka">Get it on Google Play</a></p>
+
+      <ul class="shots" aria-label="Screenshots">
+        <li><img src="/zlotowka/assets/screenshots/01-wynik-kolo.webp" width="540" height="1170" loading="lazy" alt="Monthly result with a cost pie chart"></li>
+        <li><img src="/zlotowka/assets/screenshots/02-wynik-slupki.webp" width="540" height="1170" loading="lazy" alt="Income by source as a bar chart"></li>
+        <li><img src="/zlotowka/assets/screenshots/03-transakcje.webp" width="540" height="1170" loading="lazy" alt="Transaction list with filters"></li>
+        <li><img src="/zlotowka/assets/screenshots/04-przychod.webp" width="540" height="1170" loading="lazy" alt="Adding income from a venue"></li>
+        <li><img src="/zlotowka/assets/screenshots/05-klienci.webp" width="540" height="1170" loading="lazy" alt="Individual clients"></li>
+        <li><img src="/zlotowka/assets/screenshots/06-kopia.webp" width="540" height="1170" loading="lazy" alt="Data backup: CSV export and import"></li>
+        <li><img src="/zlotowka/assets/screenshots/07-wynik-ciemny.webp" width="540" height="1170" loading="lazy" alt="Monthly result in dark theme"></li>
+      </ul>
+
+      <ul class="features">
+        <li><strong>Costs</strong> — ready-made categories for toddler classes, which you can edit, add and remove.</li>
+        <li><strong>Income</strong> — venues (e.g. nurseries) with a default rate, individual clients, optional number of children.</li>
+        <li><strong>Period result</strong> — income, costs and profit or loss for any month or date range, with pie or bar charts.</li>
+        <li><strong>Privacy</strong> — everything is stored only on your phone: no account, no ads, no tracking, no internet connection.</li>
+        <li><strong>Backup</strong> — export to a CSV file you can open in Excel, and import it on a new phone without duplicates.</li>
+      </ul>
+      <p>Złotówka is a simple helper, not accounting or tax software. Requires Android 8.0 or newer.</p>
+      <p><a href="/zlotowka/privacy/#en">Privacy policy</a> · <a href="/zlotowka/regulamin/#en">Terms of Service</a></p>
     </section>
   </main>
   <footer class="site">
