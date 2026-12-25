@@ -13,64 +13,167 @@
     <nav class="lang"><a href="#pl">PL</a><a href="#en">EN</a></nav>
   </header>
   <main>
-    <!--
-      SZABLON: treść zakłada, że aplikacja NIE zbiera danych osobowych, NIE ma kont,
-      reklam ani analityki, a dane trzyma tylko lokalnie na urządzeniu.
-      Jeśli używasz np. AdMob, Firebase Analytics/Crashlytics albo wysyłasz dane do serwera,
-      dopisz to w sekcji "Usługi zewnętrzne" i zgodnie z tym wypełnij Data safety w Google Play.
-    -->
     <section id="pl">
-      <h1>Polityka prywatności – HajsB2Beka</h1>
-      <p class="meta">Obowiązuje od: 16 grudnia 2026</p>
+      <h1>Polityka prywatności aplikacji HajsB2Beka</h1>
+      <p class="meta">Obowiązuje od: 26 grudnia 2026</p>
 
-      <h2>Administrator</h2>
-      <p>Aplikacja HajsB2Beka („Aplikacja”) jest tworzona przez Daniela Marciniaka („Twórca”). Administratorem jest DANMAR Daniel Marciniak, ul. Elżbiety Łokitekówny 5/2, 92-418 Łódź, NIP: 7752522986. Kontakt: <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
+      <h2>W skrócie</h2>
+      <ul>
+        <li>Dane wpisane do aplikacji są zapisane na Twoim urządzeniu. Nie mamy do nich dostępu i nie mamy serwera, na który by trafiały.</li>
+        <li>Aplikacja nie wymaga konta, nie wyświetla reklam i nie zawiera narzędzi analitycznych ani śledzących.</li>
+        <li>Aplikacja sama łączy się tylko z API Narodowego Banku Polskiego, żeby pobrać kurs waluty.</li>
+        <li>Jeśli masz włączoną kopię zapasową Androida, system może zapisać dane aplikacji na Twoim koncie Google.</li>
+      </ul>
 
-      <h2>Jakie dane zbieramy</h2>
-      <p>Aplikacja nie zbiera, nie przesyła ani nie udostępnia żadnych danych osobowych. Nie wymaga zakładania konta. Jedynym połączeniem z internetem jest pobieranie kursów walut z serwera Narodowego Banku Polskiego (opisane niżej).</p>
+      <h2>1. Kto odpowiada za aplikację</h2>
+      <p>Dostawcą aplikacji <strong>HajsB2Beka</strong> (identyfikator <code>app.danmar.hajsb2beka</code>) i administratorem danych opisanych w punkcie 6 jest <strong>DANMAR Daniel Marciniak</strong>, ul. Elżbiety Łokitekówny 5/2, 92-418 Łódź, NIP: 7752522986, REGON: 380501590.</p>
+      <p>Kontakt w sprawach prywatności: <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
 
-      <h2>Dane przechowywane na urządzeniu</h2>
-      <p>Dane wprowadzone w Aplikacji są zapisywane wyłącznie lokalnie na Twoim urządzeniu i nie są wysyłane do Twórcy ani osób trzecich. Możesz je usunąć w dowolnym momencie, czyszcząc dane Aplikacji w ustawieniach systemu lub odinstalowując Aplikację.</p>
+      <h2>2. Jakie dane zapisuje aplikacja</h2>
+      <p>Aplikacja zapisuje na urządzeniu to, co sam do niej wprowadzisz:</p>
+      <ul>
+        <li><strong>klienci:</strong> nazwa, e-mail, telefon, NIP, notatki i logo,</li>
+        <li><strong>projekty:</strong> nazwa, opis, status, termin, wycena, notatki, linki i ikona,</li>
+        <li><strong>finanse:</strong> kwoty, stawki i kwoty VAT, waluty, kursy, daty, kategorie, tytuły, notatki, liczba przygotowanych urządzeń, status wpisu i płatności cykliczne,</li>
+        <li><strong>ustawienia:</strong> waluta bazowa, wygląd aplikacji oraz ustawienia podatków na dany rok: forma opodatkowania, stawka i status podatnika VAT.</li>
+      </ul>
+      <p>Dane są w prywatnej pamięci aplikacji, do której inne aplikacje nie mają zwykłego dostępu. Aplikacja nie szyfruje ich dodatkowo, dlatego zalecamy blokadę ekranu urządzenia.</p>
+      <p>Dostawca nie otrzymuje tych danych, nie widzi ich i nie może ich odzyskać.</p>
 
-      <h2>Usługi zewnętrzne</h2>
-      <p>Aplikacja nie korzysta z usług reklamowych ani analitycznych firm trzecich. Pobieranie i aktualizacje Aplikacji obsługuje Google Play, zgodnie z <a href="https://policies.google.com/privacy">polityką prywatności Google</a>.</p>
-      <p>Aby przeliczać kwoty w walutach obcych, Aplikacja pobiera kursy walut z publicznego API Narodowego Banku Polskiego (<a href="https://api.nbp.pl">api.nbp.pl</a>). Zapytanie zawiera wyłącznie kod waluty i datę. Nie są w nim przesyłane żadne dane wprowadzone w Aplikacji. Jak przy każdym połączeniu internetowym, serwer NBP otrzymuje adres IP urządzenia. Twórca nie ma do niego dostępu. Kurs możesz też wpisać ręcznie, bez łączenia z internetem.</p>
+      <h2>3. Kiedy dane opuszczają urządzenie</h2>
+      <ol>
+        <li><strong>Kursy walut.</strong> Gdy potrzebny jest kurs, aplikacja wysyła do <code>api.nbp.pl</code> (Narodowy Bank Polski) kod waluty i zakres dat. Może to zrobić także w tle, przy tworzeniu wpisów cyklicznych. Nie wysyła kwot, nazw ani danych klientów. Jak przy każdym połączeniu z internetem, NBP widzi adres IP urządzenia i podstawowe dane techniczne połączenia. Połączenie jest szyfrowane (HTTPS).</li>
+        <li><strong>Kopia zapasowa Androida.</strong> Jeśli jest włączona w ustawieniach systemu, Google może zapisać dane aplikacji na Twoim koncie Google, a system może przenieść je na nowe urządzenie. Odbywa się to na zasadach Google. Kopię możesz wyłączyć w ustawieniach systemu.</li>
+        <li><strong>Kopia zapasowa tworzona w aplikacji.</strong> Plik ZIP zapisuje się w miejscu, które wybierzesz. <strong>Plik nie jest zaszyfrowany</strong> i zawiera wszystkie projekty, klientów, wpisy i obrazy. Jeśli wybierzesz dysk w chmurze, plik trafi do jego dostawcy.</li>
+        <li><strong>Raporty PDF i CSV.</strong> Zapisujesz je lub udostępniasz sam, wybranej przez siebie aplikacji lub osobie.</li>
+        <li><strong>Linki w projektach.</strong> Otwierają się w przeglądarce lub innej aplikacji, która działa według własnych zasad.</li>
+      </ol>
 
-      <h2>Dzieci</h2>
-      <p>Aplikacja nie zbiera świadomie danych od dzieci.</p>
+      <h2>4. Uprawnienia</h2>
+      <p>Aplikacja nie prosi o dostęp do lokalizacji, kontaktów, aparatu, mikrofonu ani całej galerii. Obraz ikony lub logo wskazujesz w systemowym oknie wyboru, a aplikacja otrzymuje tylko ten jeden plik.</p>
+      <p>Korzysta z internetu i informacji o stanie sieci (kursy walut) oraz z uprawnień do pracy w tle, także po ponownym uruchomieniu urządzenia (płatności cykliczne).</p>
 
-      <h2>Zmiany polityki</h2>
-      <p>O zmianach tej polityki poinformujemy, aktualizując tę stronę i datę obowiązywania.</p>
+      <h2>5. Dane Twoich klientów</h2>
+      <p>Jeśli wpisujesz do aplikacji dane innych osób w związku z działalnością zawodową, to Ty decydujesz o celu i sposobie ich użycia, więc zwykle Ty jesteś ich administratorem w rozumieniu RODO. Dostawca nie przetwarza tych danych w Twoim imieniu, bo nie ma do nich dostępu. Zadbaj o bezpieczeństwo urządzenia, kopii zapasowych i raportów.</p>
 
-      <h2>Kontakt</h2>
-      <p>Pytania dotyczące prywatności: <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
+      <h2>6. Jakie dane może otrzymać Dostawca</h2>
+      <div class="table-wrap" role="region" aria-label="Jakie dane może otrzymać Dostawca" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Sytuacja</th><th scope="col">Dane</th><th scope="col">Cel i podstawa prawna (RODO)</th><th scope="col">Jak długo</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Piszesz do nas</td><td>Adres e-mail, treść wiadomości i załączniki</td><td>Odpowiedź na wiadomość: prawnie uzasadniony interes (art. 6 ust. 1 lit. f)</td><td>Przez czas potrzebny do załatwienia sprawy</td></tr>
+            <tr><td>Składasz reklamację</td><td>Jak wyżej oraz dane potrzebne do jej rozpatrzenia</td><td>Obowiązek prawny (art. 6 ust. 1 lit. c) i obrona przed roszczeniami (lit. f)</td><td>Do upływu terminu przedawnienia roszczeń</td></tr>
+            <tr><td>Kupujesz aplikację w Google Play</td><td>Dane zamówienia udostępniane przez Google; nie dostajemy numeru karty</td><td>Wykonanie umowy (lit. b), rozliczenia podatkowe (lit. c)</td><td>Przez okres wymagany przepisami podatkowymi</td></tr>
+            <tr><td>Oceniasz aplikację w Google Play</td><td>Nazwa profilu, treść opinii, podstawowe dane o urządzeniu</td><td>Odpowiedź na opinię i poprawa aplikacji (lit. f)</td><td>Zgodnie z zasadami Google Play</td></tr>
+            <tr><td>Aplikacja ulega awarii, a w systemie włączono wysyłanie danych diagnostycznych</td><td>Raport techniczny Google Play: model, wersja Androida, miejsce błędu</td><td>Naprawa błędów (lit. f)</td><td>Zgodnie z zasadami Google Play</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Podanie danych jest dobrowolne, ale bez nich możemy nie być w stanie odpowiedzieć lub rozpatrzyć reklamacji. Nie wysyłaj nam kopii zapasowej, jeśli o nią nie poprosimy, bo zawiera dane Twoich klientów.</p>
+      <p>Odbiorcami danych mogą być Google (sklep Google Play), dostawca poczty e-mail Microsoft (Outlook.com) oraz biuro rachunkowe, jeśli wymagają tego rozliczenia. Google działa według własnej polityki prywatności: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. Google może przetwarzać dane poza Europejskim Obszarem Gospodarczym, stosując zabezpieczenia opisane w tej polityce.</p>
+      <p>Nie sprzedajemy danych, nie profilujemy użytkowników i nie podejmujemy wobec nich zautomatyzowanych decyzji.</p>
+
+      <h2>7. Usuwanie danych</h2>
+      <ul>
+        <li>Projekty, klientów i wpisy usuwasz w aplikacji.</li>
+        <li>Wszystkie dane z urządzenia usuwa wyczyszczenie danych aplikacji w ustawieniach Androida lub jej odinstalowanie.</li>
+        <li>Kopie na koncie Google usuwasz w ustawieniach konta Google, a zapisane pliki ZIP, PDF i CSV tam, gdzie je zapisałeś.</li>
+        <li>Usunięcia danych, które mamy z korespondencji, możesz zażądać pod adresem <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</li>
+      </ul>
+
+      <h2>8. Twoje prawa</h2>
+      <p>W zakresie danych z punktu 6 masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia oraz do sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie. Napisz na <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
+      <p>Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych: <a href="https://uodo.gov.pl">https://uodo.gov.pl</a>.</p>
+
+      <h2>9. Dzieci</h2>
+      <p>Aplikacja jest przeznaczona dla osób prowadzących projekty i działalność zarobkową. Nie jest kierowana do dzieci.</p>
+
+      <h2>10. Zmiany polityki</h2>
+      <p>Jeśli zmieni się działanie aplikacji lub przepisy, zaktualizujemy tę politykę. Nową wersję opublikujemy na tej stronie z datą obowiązywania.</p>
     </section>
 
     <section id="en" class="lang-block">
       <h1>Privacy policy – HajsB2Beka</h1>
-      <p class="meta">Effective date: December 16, 2026</p>
+      <p class="meta">Effective date: December 26, 2026</p>
+      <p class="meta">This is a translation. In case of any discrepancy, the Polish version above prevails.</p>
 
-      <h2>Controller</h2>
-      <p>The HajsB2Beka app (“the App”) is developed by Daniel Marciniak (“the Developer”). The data controller is DANMAR Daniel Marciniak, ul. Elżbiety Łokitekówny 5/2, 92-418 Łódź, Poland, NIP (Polish Tax Identification Number): 7752522986. Contact: <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
+      <h2>Summary</h2>
+      <ul>
+        <li>Data you enter in the app is stored on your device. We have no access to it and no server it could be sent to.</li>
+        <li>The app requires no account, shows no ads and contains no analytics or tracking tools.</li>
+        <li>On its own, the app connects only to the API of the National Bank of Poland (NBP) to download exchange rates.</li>
+        <li>If Android backup is turned on, the system may save the app's data to your Google account.</li>
+      </ul>
 
-      <h2>Data we collect</h2>
-      <p>The App does not collect, transmit or share any personal data. No account is required. The only internet connection is used to download exchange rates from the National Bank of Poland (described below).</p>
+      <h2>1. Who is responsible for the app</h2>
+      <p>The provider of the <strong>HajsB2Beka</strong> app (identifier <code>app.danmar.hajsb2beka</code>) and the controller of the data described in section 6 is <strong>DANMAR Daniel Marciniak</strong>, ul. Elżbiety Łokitekówny 5/2, 92-418 Łódź, Poland, NIP (Tax ID): 7752522986, REGON (business statistical number): 380501590 (“the Provider”).</p>
+      <p>Privacy contact: <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
 
-      <h2>Data stored on your device</h2>
-      <p>Data you enter in the App is stored only locally on your device and is never sent to the Developer or any third party. You can delete it at any time by clearing the App's data in system settings or by uninstalling the App.</p>
+      <h2>2. What the app stores</h2>
+      <p>The app stores on your device what you enter yourself:</p>
+      <ul>
+        <li><strong>clients:</strong> name, email, phone number, tax ID (NIP), notes and logo,</li>
+        <li><strong>projects:</strong> name, description, status, deadline, quote, notes, links and icon,</li>
+        <li><strong>finances:</strong> amounts, VAT rates and amounts, currencies, exchange rates, dates, categories, titles, notes, number of devices prepared, entry status and recurring payments,</li>
+        <li><strong>settings:</strong> base currency, app appearance and tax settings for a given year: form of taxation, rate and VAT payer status.</li>
+      </ul>
+      <p>The data is kept in the app's private storage, which other apps cannot normally access. The app does not additionally encrypt it, so we recommend using a screen lock on your device.</p>
+      <p>The Provider does not receive this data, cannot see it and cannot recover it.</p>
 
-      <h2>Third-party services</h2>
-      <p>The App does not use third-party advertising or analytics services. Downloads and updates are handled by Google Play, subject to <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
-      <p>To convert foreign-currency amounts, the App downloads exchange rates from the public API of the National Bank of Poland (<a href="https://api.nbp.pl">api.nbp.pl</a>). A request contains only the currency code and the date. No data you enter in the App is sent. As with any internet connection, the NBP server receives your device's IP address. The Developer has no access to it. You can also enter a rate manually without connecting to the internet.</p>
+      <h2>3. When data leaves your device</h2>
+      <ol>
+        <li><strong>Exchange rates.</strong> When a rate is needed, the app sends the currency code and a date range to <code>api.nbp.pl</code> (National Bank of Poland). It may also do this in the background when creating recurring entries. It does not send amounts, names or client data. As with any internet connection, NBP sees the device's IP address and basic technical connection data. The connection is encrypted (HTTPS).</li>
+        <li><strong>Android backup.</strong> If it is turned on in system settings, Google may save the app's data to your Google account, and the system may transfer it to a new device. This takes place under Google's terms. You can turn the backup off in system settings.</li>
+        <li><strong>Backup created in the app.</strong> A ZIP file is saved in a location you choose. <strong>The file is not encrypted</strong> and contains all projects, clients, entries and images. If you choose a cloud drive, the file goes to its provider.</li>
+        <li><strong>PDF and CSV reports.</strong> You save them or share them yourself with an app or person of your choice.</li>
+        <li><strong>Links in projects.</strong> They open in a browser or another app, which operates under its own terms.</li>
+      </ol>
 
-      <h2>Children</h2>
-      <p>The App does not knowingly collect data from children.</p>
+      <h2>4. Permissions</h2>
+      <p>The app does not ask for access to your location, contacts, camera, microphone or entire gallery. You choose an icon or logo image in the system picker, and the app receives only that one file.</p>
+      <p>It uses the internet and network state information (exchange rates) and permissions to work in the background, including after the device restarts (recurring payments).</p>
 
-      <h2>Changes</h2>
-      <p>Any changes to this policy will be posted on this page with an updated effective date.</p>
+      <h2>5. Your clients' data</h2>
+      <p>If you enter other people's data in the app in connection with your professional activity, you decide why and how it is used, so you are usually its controller under the GDPR. The Provider does not process this data on your behalf, because it has no access to it. Keep your device, backups and reports secure.</p>
 
-      <h2>Contact</h2>
-      <p>Privacy questions: <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
+      <h2>6. What data the Provider may receive</h2>
+      <div class="table-wrap" role="region" aria-label="What data the Provider may receive" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Situation</th><th scope="col">Data</th><th scope="col">Purpose and legal basis (GDPR)</th><th scope="col">How long</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>You write to us</td><td>Email address, message content and attachments</td><td>Replying to your message: legitimate interest (Article 6(1)(f))</td><td>For the time needed to handle the matter</td></tr>
+            <tr><td>You make a complaint</td><td>As above, plus data needed to handle it</td><td>Legal obligation (Article 6(1)(c)) and defence against claims (point (f))</td><td>Until the limitation period for claims expires</td></tr>
+            <tr><td>You buy the app on Google Play</td><td>Order data provided by Google; we do not receive your card number</td><td>Performance of the contract (point (b)), tax settlements (point (c))</td><td>For the period required by tax law</td></tr>
+            <tr><td>You review the app on Google Play</td><td>Profile name, review content, basic device data</td><td>Replying to the review and improving the app (point (f))</td><td>In accordance with Google Play rules</td></tr>
+            <tr><td>The app crashes and sending diagnostic data is turned on in the system</td><td>Google Play technical report: model, Android version, location of the error</td><td>Fixing errors (point (f))</td><td>In accordance with Google Play rules</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Providing data is voluntary, but without it we may be unable to reply or handle a complaint. Do not send us a backup unless we ask for it, because it contains your clients' data.</p>
+      <p>Data may be received by Google (the Google Play store), the email provider Microsoft (Outlook.com) and an accounting office, if required for settlements. Google operates under its own privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. Google may process data outside the European Economic Area, using the safeguards described in that policy.</p>
+      <p>We do not sell data, profile users or make automated decisions about them.</p>
+
+      <h2>7. Deleting data</h2>
+      <ul>
+        <li>You can delete projects, clients and entries in the app.</li>
+        <li>Clearing the app's data in Android settings or uninstalling the app deletes all data from the device.</li>
+        <li>You can delete backups in your Google account in your Google account settings, and saved ZIP, PDF and CSV files wherever you saved them.</li>
+        <li>You can request deletion of data we hold from correspondence at <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</li>
+      </ul>
+
+      <h2>8. Your rights</h2>
+      <p>For the data described in section 6, you have the right to access, rectify, erase, restrict the processing of and port your data, and to object to processing based on legitimate interest. Write to <a href="mailto:dan.marciniak@outlook.com">dan.marciniak@outlook.com</a>.</p>
+      <p>You can also lodge a complaint with the President of the Polish Personal Data Protection Office: <a href="https://uodo.gov.pl">https://uodo.gov.pl</a>.</p>
+
+      <h2>9. Children</h2>
+      <p>The app is intended for people who run projects and earn income from their activity. It is not directed at children.</p>
+
+      <h2>10. Changes</h2>
+      <p>If the way the app works or the law changes, we will update this policy. The new version will be published on this page with its effective date.</p>
     </section>
   </main>
   <footer class="site">

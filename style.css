@@ -50,3 +50,7 @@ footer.site { color: var(--muted); font-size: 14px; padding-top: 40px; padding-b
 .shots li { flex: 0 0 auto; scroll-snap-align: start; }
 .shots img { display: block; width: 200px; height: auto; border-radius: 16px; border: 1px solid var(--border); background: var(--card); }
 ul.features li { margin-bottom: 8px; }
+.table-wrap { overflow-x: auto; margin: 16px 0; }
+.table-wrap table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.table-wrap th, .table-wrap td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+.table-wrap th { background: var(--card); }
