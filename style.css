@@ -54,3 +54,4 @@ ul.features li { margin-bottom: 8px; }
 .table-wrap table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
 .table-wrap th, .table-wrap td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
 .table-wrap th { background: var(--card); }
+.shots.wide img { width: min(480px, 80vw); }
